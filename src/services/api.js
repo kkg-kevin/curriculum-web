@@ -10,6 +10,7 @@ import axios from 'axios';
 import { API_URL, USE_MOCK } from '../config/env.js';
 import { mockAdapter } from '../mocks/mockApi.js';
 import { visitSourceHeader } from '../utils/visitSource.js';
+import { trackApiSuccess } from '../utils/analytics.js';
 
 const api = axios.create({
   baseURL: API_URL,
@@ -37,6 +38,17 @@ api.interceptors.request.use((config) => {
     if (visit) config.headers['X-Visit-Source'] = visit;
   }
   return config;
+});
+
+// A form that went through is sent to Google Analytics as a named event (utils/analytics.js;
+// only on the live site, never anything personal).
+api.interceptors.response.use((res) => {
+  try {
+    trackApiSuccess(res.config, res.data?.data ?? res.data);
+  } catch {
+    /* analytics must never break a form */
+  }
+  return res;
 });
 
 /**

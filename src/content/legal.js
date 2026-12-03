@@ -16,7 +16,7 @@ const UPDATED = '8 October 2026';
 export const privacyPolicy = {
   title: 'Privacy Policy',
   description: 'What personal information Digifunzi collects on this website, why, who sees it, and how to see, correct or delete it.',
-  updated: '9 November 2026', // how a visitor first found the site, and a referral code (utils/visitSource.js)
+  updated: '3 December 2026', // Google Analytics (utils/analytics.js); also how a visitor first found the site, and a referral code (utils/visitSource.js)
   intro:
     'This page explains what Digifunzi collects when you use this website, what we do with it, and the choices you have. Most of what we collect is about children, given to us by a parent or guardian, so we try to ask for as little as we need.',
   sections: [
@@ -42,9 +42,9 @@ export const privacyPolicy = {
       ],
     },
     {
-      heading: 'What we do not collect',
+      heading: 'Cookies, analytics and what we do not collect',
       paragraphs: [
-        'This website does not use advertising or analytics cookies, and it does not track you across other sites. It keeps two small things in your own browser: whether you chose the light or dark theme, and how you first reached this website (the first page you opened, the site that linked you here, and any campaign tag on that link). The second is sent to us only with a form you submit, so we know which of our pages and posts help families find us. If you came by someone’s referral link, or type their referral code when signing up, we note that code so they can be thanked for referring you. They see only your first name and what you signed up for, never your contact details. A visit more than 30 days later starts it afresh. Club pages show a map from Google Maps; when it loads, Google may set its own cookies under Google’s privacy policy. We do not take card or mobile-money details on this site.',
+        'This website does not use advertising cookies, and it does not track you across other sites. To see how the website is used, we use Google Analytics: it sets its own cookies and tells us which pages are visited, roughly where visitors are (country and town), what kind of device and browser they use, and when a form such as an enquiry or a sign-up is sent. We never send Google your name, email, phone number, your child’s details or anything you type into a form, and we see these figures only as totals, never as a record of one person. You can block these cookies in your browser settings, or with Google’s opt-out add-on (tools.google.com/dlpage/gaoptout), and the website works the same. It also keeps two small things in your own browser: whether you chose the light or dark theme, and how you first reached this website (the first page you opened, the site that linked you here, and any campaign tag on that link). The second is sent to us only with a form you submit, so we know which of our pages and posts help families find us. If you came by someone’s referral link, or type their referral code when signing up, we note that code so they can be thanked for referring you. They see only your first name and what you signed up for, never your contact details. A visit more than 30 days later starts it afresh. Club pages show a map from Google Maps; when it loads, Google may set its own cookies under Google’s privacy policy. We do not take card or mobile-money details on this site.',
       ],
     },
     {
