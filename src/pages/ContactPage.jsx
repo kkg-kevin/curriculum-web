@@ -39,7 +39,7 @@ export default function ContactPage() {
   return (
     <>
       <SeoHead
-        title="Contact Us"
+        title="Contact Digifunzi: classes, clubs and school programmes"
         description="Get in touch with the Digifunzi team about robotics and STEM programmes for your family or school in Kenya."
       />
       <JsonLd data={organizationSchema()} />

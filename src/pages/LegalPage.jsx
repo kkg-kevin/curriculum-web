@@ -35,7 +35,7 @@ export default function LegalPage({ doc: docKey }) {
   const doc = DOCS[docKey];
   return (
     <>
-      <SeoHead title={doc.title} description={doc.description} />
+      <SeoHead title={doc.seoTitle || doc.title} description={doc.description} />
       <PageHeader title={doc.title} lead={doc.intro} />
 
       <Section>

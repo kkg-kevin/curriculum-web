@@ -1,3 +1,4 @@
+import { Fragment } from 'react';
 import { Link as RouterLink } from 'react-router-dom';
 import Box from '@mui/material/Box';
 import Img from '../common/Img.jsx';
@@ -42,7 +43,6 @@ const wordClip = {
   verticalAlign: 'top',
   py: '0.12em',
   my: '-0.12em',
-  mr: '0.26em',
 };
 
 const wordInner = (index) => ({
@@ -416,11 +416,14 @@ export default function Hero() {
 
             <Typography variant="h1" component="h1" sx={{ mb: 3, ...headingSheen }}>
               {HEADING_WORDS.map((word, i) => (
-                <Box key={`${word}-${i}`} component="span" sx={wordClip}>
-                  <Box component="span" sx={wordInner(i)}>
-                    {word}
+                <Fragment key={`${word}-${i}`}>
+                  {i > 0 && ' '}
+                  <Box component="span" sx={wordClip}>
+                    <Box component="span" sx={wordInner(i)}>
+                      {word}
+                    </Box>
                   </Box>
-                </Box>
+                </Fragment>
               ))}
             </Typography>
 
