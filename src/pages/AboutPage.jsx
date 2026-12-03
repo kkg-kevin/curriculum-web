@@ -28,7 +28,7 @@ export default function AboutPage() {
   return (
     <>
       <SeoHead
-        title="About Us"
+        title="About Digifunzi: coding, robotics and AI for kids in Kenya"
         description="Digifunzi is an impact-driven digital literacy programme. Our mission: empower the youth in Africa with skills for the digital economy."
       />
       <JsonLd data={organizationSchema()} />

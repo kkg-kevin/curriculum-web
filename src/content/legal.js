@@ -15,6 +15,7 @@ const UPDATED = '8 October 2026';
 
 export const privacyPolicy = {
   title: 'Privacy Policy',
+  seoTitle: 'Privacy Policy: how Digifunzi looks after your information',
   description: 'What personal information Digifunzi collects on this website, why, who sees it, and how to see, correct or delete it.',
   updated: '3 December 2026', // Google Analytics (utils/analytics.js); also how a visitor first found the site, and a referral code (utils/visitSource.js)
   intro:
@@ -186,6 +187,7 @@ export const affiliateTerms = {
 
 export const termsOfUse = {
   title: 'Terms of Use',
+  seoTitle: 'Terms of Use for the Digifunzi website and sign-ups',
   description: 'The terms for using the Digifunzi website: enquiries, prices, accounts and payment, and what you can do with our content.',
   updated: UPDATED,
   intro:
