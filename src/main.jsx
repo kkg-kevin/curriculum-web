@@ -15,6 +15,7 @@ import { ColorModeProvider } from './theme/ColorModeProvider.jsx';
 import { installPrerenderSignal } from './utils/prerenderSignal.js';
 import { captureVisitSource } from './utils/visitSource.js';
 import { revealWhenReady } from './utils/bootSkeleton.js';
+import { installAnalytics } from './utils/analytics.js';
 
 const queryClient = new QueryClient({
   defaultOptions: {
@@ -28,6 +29,7 @@ const queryClient = new QueryClient({
 
 installPrerenderSignal(queryClient);
 captureVisitSource();
+installAnalytics();
 
 ReactDOM.createRoot(document.getElementById('root')).render(
   <React.StrictMode>
